@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" role="img" aria-label="SYA — Mon commerce, en ordre">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="100" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d7a5c"/><stop offset="1" stop-color="#073d2f"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="8" width="96" height="96" rx="27" fill="url(#bg)"/>
+  <path d="M76 36c-5-7-13-10-21-10-12 0-21 7-21 17 0 19 37 11 37 25 0 7-7 11-16 11-9 0-16-4-21-10" fill="none" stroke="#fff7e8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M33 84h13M51 84h10M66 84h13" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="80" cy="76" r="7" fill="#f59e0b"/>
+  <text x="124" y="58" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="900" letter-spacing="7" fill="#083f31">SYA</text>
+  <text x="127" y="86" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#68766f">Mon commerce, en ordre.</text>
+</svg>

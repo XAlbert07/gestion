@@ -1,0 +1,1 @@
+{"description":"SYA — Mon commerce au quotidien","devDependencies":{"@tailwindcss/cli":"^4.0.0","tailwindcss":"^4.0.0"},"name":"sya-commerce","private":true,"scripts":{"build:css":"tailwindcss -i src/input.css -o assets/css/tailwind.css --minify","serve":"python3 -m http.server 5173"},"version":"1.0.0"}
